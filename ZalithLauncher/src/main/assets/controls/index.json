@@ -1,0 +1,26 @@
+[
+  {
+    "name": "4-Finger Claw PvP",
+    "author": "Mobile Client Pro",
+    "description": "High-speed 4-finger layout for competitive sword and combo PvP.",
+    "file": "pvp_claw.json"
+  },
+  {
+    "name": "Bedwars & Speedbridge",
+    "author": "Mobile Client Pro",
+    "description": "Optimized right-click and sneak placement for fast bridging.",
+    "file": "bedwars_bridge.json"
+  },
+  {
+    "name": "Crystal PvP Hotbar",
+    "author": "Mobile Client Pro",
+    "description": "Quick hotbar slot shortcuts (1-4 & Offhand) for Crystal PvP.",
+    "file": "crystal_pvp.json"
+  },
+  {
+    "name": "Modded & Clean UI",
+    "author": "Mobile Client Pro",
+    "description": "Minimalist screen with a collapsible drawer for F3, F5, and Tab.",
+    "file": "modded_clean.json"
+  }
+]
