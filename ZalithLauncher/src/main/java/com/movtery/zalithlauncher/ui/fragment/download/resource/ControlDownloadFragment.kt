@@ -22,7 +22,7 @@ import java.net.URL
 
 class ControlDownloadFragment(private val parentFragment: Fragment? = null) : Fragment() {
 
-      private val baseUrl = "https://raw." + githubusercontent.com" + "/mamooodmostafaamostafa-oss/Mobileclient-control/main/"
+      private val baseUrl = "https://raw." + "githubusercontent.com" + "/mamooodmostafaamostafa-oss/Mobileclient-control/main/"
   
   
 
