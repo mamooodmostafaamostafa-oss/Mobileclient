@@ -69,7 +69,8 @@ android {
     }
 
     defaultConfig {
-        applicationId = nameId
+        applicationId = "com.mobileclient.launcher"
+        
         minSdk = 26
         targetSdk = 34
         versionCode = launcherVersionCode
