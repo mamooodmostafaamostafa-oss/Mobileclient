@@ -96,6 +96,6 @@ class DownloadFragment : FragmentWithAnim(R.layout.fragment_download) {
             }
         }
 
-        }
+        
     }
 }
