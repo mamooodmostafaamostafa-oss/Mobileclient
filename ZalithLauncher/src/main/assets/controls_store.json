@@ -1,0 +1,92 @@
+[
+  {
+    "name": "ujwhsuej Official 3-Finger",
+    "author": "ujwhsuej (Creator)",
+    "description": "Signature 3-finger hybrid layout by Mobile Client creator.",
+    "fileName": "ujwhsuej_3finger.json",
+    "layout": {
+      "mControlDataList": [
+        {"bgColor": 1291845632, "cornerRadius": 35.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.87 * ${screen_width}", "dynamicY": "0.16 * ${screen_height}", "height": 70.0, "isHideable": true, "isSwipeable": false, "isToggle": false, "keycodes": [-1, 0, 0, 0], "name": "Attack", "opacity": 0.8, "passThruEnabled": false, "strokeColor": -16718081, "strokeWidth": 2, "width": 70.0},
+        {"bgColor": 1291845632, "cornerRadius": 32.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.87 * ${screen_width}", "dynamicY": "0.70 * ${screen_height}", "height": 66.0, "isHideable": true, "isSwipeable": false, "isToggle": false, "keycodes": [-2, 0, 0, 0], "name": "Use", "opacity": 0.8, "passThruEnabled": false, "strokeColor": -16718081, "strokeWidth": 2, "width": 66.0}
+      ],
+      "mDrawerDataList": [],
+      "mJoystickDataList": [
+        {"bgColor": 1291845632, "cornerRadius": 0.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.12 * ${screen_width}", "dynamicY": "0.72 * ${screen_height}", "height": 115.0, "isHideable": true, "opacity": 0.78, "strokeColor": -16718081, "strokeWidth": 2, "width": 115.0}
+      ],
+      "scaledAt": 100.0,
+      "version": 8
+    }
+  },
+  {
+    "name": "Horizonprine All-in-One",
+    "author": "Horizonprine Style",
+    "description": "Complete multi-purpose layout covering PvP, bridging, and survival.",
+    "fileName": "horizonprine_all.json",
+    "layout": {
+      "mControlDataList": [
+        {"bgColor": 1291845632, "cornerRadius": 32.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.87 * ${screen_width}", "dynamicY": "0.20 * ${screen_height}", "height": 64.0, "isHideable": true, "isSwipeable": false, "isToggle": false, "keycodes": [-1, 0, 0, 0], "name": "Hit", "opacity": 0.75, "passThruEnabled": false, "strokeColor": -16718081, "strokeWidth": 2, "width": 64.0},
+        {"bgColor": 1291845632, "cornerRadius": 32.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.87 * ${screen_width}", "dynamicY": "0.46 * ${screen_height}", "height": 64.0, "isHideable": true, "isSwipeable": false, "isToggle": false, "keycodes": [-2, 0, 0, 0], "name": "Place", "opacity": 0.75, "passThruEnabled": false, "strokeColor": -16718081, "strokeWidth": 2, "width": 64.0}
+      ],
+      "mDrawerDataList": [],
+      "mJoystickDataList": [
+        {"bgColor": 1291845632, "cornerRadius": 0.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.12 * ${screen_width}", "dynamicY": "0.72 * ${screen_height}", "height": 110.0, "isHideable": true, "opacity": 0.75, "strokeColor": -16718081, "strokeWidth": 2, "width": 110.0}
+      ],
+      "scaledAt": 100.0,
+      "version": 8
+    }
+  },
+  {
+    "name": "Hightestguy (hightestindaroom) CPvP",
+    "author": "Hightestguy Style",
+    "description": "Ultra-fast Crystal PvP setup built for rapid crystal placement and detonation.",
+    "fileName": "hightestguy_cpvp.json",
+    "layout": {
+      "mControlDataList": [
+        {"bgColor": 1291845632, "cornerRadius": 35.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.87 * ${screen_width}", "dynamicY": "0.15 * ${screen_height}", "height": 70.0, "isHideable": true, "isSwipeable": false, "isToggle": false, "keycodes": [-1, 0, 0, 0], "name": "Detonate", "opacity": 0.8, "passThruEnabled": false, "strokeColor": -16718081, "strokeWidth": 2, "width": 70.0},
+        {"bgColor": 1291845632, "cornerRadius": 35.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.09 * ${screen_width}", "dynamicY": "0.15 * ${screen_height}", "height": 68.0, "isHideable": true, "isSwipeable": false, "isToggle": false, "keycodes": [-2, 0, 0, 0], "name": "Place Crystal", "opacity": 0.8, "passThruEnabled": false, "strokeColor": -16718081, "strokeWidth": 2, "width": 68.0}
+      ],
+      "mDrawerDataList": [],
+      "mJoystickDataList": [
+        {"bgColor": 1291845632, "cornerRadius": 0.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.12 * ${screen_width}", "dynamicY": "0.72 * ${screen_height}", "height": 115.0, "isHideable": true, "opacity": 0.78, "strokeColor": -16718081, "strokeWidth": 2, "width": 115.0}
+      ],
+      "scaledAt": 100.0,
+      "version": 8
+    }
+  },
+  {
+    "name": "PojavXPain (ahaz3m) 4-Finger CPvP",
+    "author": "PojavXPain / ahaz3m Style",
+    "description": "4-finger claw Crystal PvP layout with top index triggers.",
+    "fileName": "pojavxpain_cpvp.json",
+    "layout": {
+      "mControlDataList": [
+        {"bgColor": 1291845632, "cornerRadius": 35.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.87 * ${screen_width}", "dynamicY": "0.15 * ${screen_height}", "height": 70.0, "isHideable": true, "isSwipeable": false, "isToggle": false, "keycodes": [-1, 0, 0, 0], "name": "Attack", "opacity": 0.78, "passThruEnabled": false, "strokeColor": -16718081, "strokeWidth": 2, "width": 70.0},
+        {"bgColor": 1291845632, "cornerRadius": 30.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.87 * ${screen_width}", "dynamicY": "0.70 * ${screen_height}", "height": 64.0, "isHideable": true, "isSwipeable": false, "isToggle": false, "keycodes": [-2, 0, 0, 0], "name": "Place", "opacity": 0.78, "passThruEnabled": false, "strokeColor": -1, "strokeWidth": 1, "width": 64.0}
+      ],
+      "mDrawerDataList": [],
+      "mJoystickDataList": [
+        {"bgColor": 1291845632, "cornerRadius": 0.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.12 * ${screen_width}", "dynamicY": "0.72 * ${screen_height}", "height": 115.0, "isHideable": true, "opacity": 0.75, "strokeColor": -16718081, "strokeWidth": 2, "width": 115.0}
+      ],
+      "scaledAt": 100.0,
+      "version": 8
+    }
+  },
+  {
+    "name": "MystexFox 4-Finger Crystal PvP",
+    "author": "MystexFox Style",
+    "description": "4-finger claw layout optimized for fast crystal chaining.",
+    "fileName": "mystexfox_cpvp.json",
+    "layout": {
+      "mControlDataList": [
+        {"bgColor": 1291845632, "cornerRadius": 35.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.87 * ${screen_width}", "dynamicY": "0.16 * ${screen_height}", "height": 68.0, "isHideable": true, "isSwipeable": false, "isToggle": false, "keycodes": [-1, 0, 0, 0], "name": "Hit", "opacity": 0.76, "passThruEnabled": false, "strokeColor": -16718081, "strokeWidth": 2, "width": 68.0},
+        {"bgColor": 1291845632, "cornerRadius": 35.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.09 * ${screen_width}", "dynamicY": "0.16 * ${screen_height}", "height": 66.0, "isHideable": true, "isSwipeable": false, "isToggle": false, "keycodes": [-2, 0, 0, 0], "name": "Place", "opacity": 0.76, "passThruEnabled": false, "strokeColor": -16718081, "strokeWidth": 2, "width": 66.0}
+      ],
+      "mDrawerDataList": [],
+      "mJoystickDataList": [
+        {"bgColor": 1291845632, "cornerRadius": 0.0, "displayInGame": true, "displayInMenu": false, "dynamicX": "0.12 * ${screen_width}", "dynamicY": "0.72 * ${screen_height}", "height": 112.0, "isHideable": true, "opacity": 0.76, "strokeColor": -16718081, "strokeWidth": 2, "width": 112.0}
+      ],
+      "scaledAt": 100.0,
+      "version": 8
+    }
+  }
+]
