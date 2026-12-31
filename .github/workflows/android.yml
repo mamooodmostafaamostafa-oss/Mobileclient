@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-22.04
     strategy:
       matrix:
-        arch: [ "arm64" ]
+       arch: [ "arm64", "arm", "all" ]
       fail-fast: false
 
     steps:
