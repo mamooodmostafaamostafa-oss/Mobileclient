@@ -80,7 +80,8 @@ android {
     }
 
     buildTypes {
-        val storageProviderId = "$nameId.storage_provider"
+        val storageProviderId = "com.mobileclient.launcher.storage_provider"
+        
 
         getByName("debug") {
             applicationIdSuffix = ".debug"
